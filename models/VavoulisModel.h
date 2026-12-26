@@ -53,7 +53,7 @@ class VavoulisModel : public NeuronBase<Precision> {
 
   static std::vector<std::string> ParamNames()
 	{
-    return std::vector<std::string> {"tau_p", "tau_q", "g_eca", "g_ecs"};
+    return std::vector<std::string> {"n_type", "tau_p", "tau_q", "g_eca", "g_ecs"};
 	}
 
   static std::vector<std::string> TypeNames()
